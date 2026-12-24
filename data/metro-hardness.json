@@ -659,15 +659,15 @@
       "hardness_value_original": "13-19 gpg (south), 13-17 gpg (central), 14-18 gpg (north)",
       "unit_original": "gpg",
       "hardness_ppm": null,
-      "ppm_min": 222,
-      "ppm_max": 325,
+      "ppm_min": 215,
+      "ppm_max": 290,
       "band": "Very hard",
-      "band_note": "All service areas very hard. Range by area: south 222-325 ppm, central 222-291 ppm, north 239-308 ppm.",
-      "source_url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/hard-water-fact-sheet.pdf",
+      "band_note": "south 230-260 ppm, central 215-285 ppm, north 230-290 ppm",
+      "source_url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/annual-reports/2026-water-quality-report.pdf",
       "source_year": "2025",
-      "retrieved_date": "2026-08-09",
+      "retrieved_date": "2026-12-23",
       "confidence": "exact",
-      "notes": "From Scottsdale Water hard water fact sheet and 2021 WQ report (primary sources). Cross-reference: AZ-phoenix-water (same metro, different utility). Phoenix metro secondary system."
+      "notes": "From the 2026 Water Quality Report, table \"Approximate Hardness Levels\", ppm as printed."
     },
     {
       "system_id": "AZ-mesa-water",
