@@ -113,14 +113,15 @@
       "city": "Scottsdale",
       "state": "AZ",
       "utility_name": "City of Scottsdale Water Resources",
-      "display_ppm": 274,
-      "ppm_min": 222,
-      "ppm_max": 325,
+      "display_ppm": 253,
+      "ppm_min": 215,
+      "ppm_max": 290,
       "band": "Very hard",
-      "source_url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/hard-water-fact-sheet.pdf",
+      "source_url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/annual-reports/2026-water-quality-report.pdf",
       "source_year": "2025",
       "confidence": "exact",
-      "treatment_note": null
+      "treatment_note": null,
+      "verified_date": "2026-12-23"
     },
     {
       "slug": "jacksonville-fl",
